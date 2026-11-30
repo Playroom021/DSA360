@@ -1,5 +1,5 @@
 class Node {
-    int data
+    int data;
     Node left,right;
     Node (int data){
         this.data=data;
@@ -22,7 +22,7 @@ public class DeleteNode{
         }
 
         if (key <root.data){
-            root.left = delete(root.left,key);;
+            root.left = delete(root.left,key);
         }
         else if (key>root.data){
             root.right = delete(root.right,key);
@@ -35,11 +35,11 @@ public class DeleteNode{
                 return root.left;
             }
 
-            node sussessor =findMin(root.right);
+            Node successor = findMin(root.right);
 
-            root.data = sussessor.data;
+            root.data = successor.data;
 
-            root.right = delete(root.right, sussessor.data);
+            root.right = delete(root.right, successor.data);
         }
         return root; 
     }
