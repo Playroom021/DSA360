@@ -1,4 +1,3 @@
-package day007 ;
 
 import java.util.HashMap;
 
